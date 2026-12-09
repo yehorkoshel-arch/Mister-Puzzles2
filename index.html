@@ -407,6 +407,6 @@ function action(el,delta){if(el.classList.contains('pv27-channel'))select(channe
   document.title='PuzzleVision AI 2.8 — Living Character';document.querySelectorAll('.version').forEach(x=>x.textContent='v2.8');document.querySelectorAll('.pv25-controls h3').forEach(x=>x.textContent='TV Studio 2.8');document.querySelectorAll('.pv27-panel h3').forEach(x=>x.textContent='📺 Interactive TV Head 2.8');
 })();
 </script><script>
-(()=>{const stamp=()=>{document.querySelectorAll('.version').forEach(x=>x.textContent='v2.8');document.querySelectorAll('.pv25-controls h3').forEach(x=>x.textContent='TV Studio 2.8');document.querySelectorAll('.pv27-panel h3').forEach(x=>x.textContent='📺 Interactive TV Head 2.8')};new MutationObserver(stamp).observe(document.body,{childList:true,subtree:true});stamp()})();
+(()=>{const stamp=()=>{document.querySelectorAll('.version').forEach(x=>{if(x.textContent!=='v2.8')x.textContent='v2.8'});document.querySelectorAll('.pv25-controls h3').forEach(x=>{if(x.textContent!=='TV Studio 2.8')x.textContent='TV Studio 2.8'});document.querySelectorAll('.pv27-panel h3').forEach(x=>{if(x.textContent!=='📺 Interactive TV Head 2.8')x.textContent='📺 Interactive TV Head 2.8'})};new MutationObserver(stamp).observe(document.body,{childList:true,subtree:true});stamp()})();
 </script></body>
 </html>
